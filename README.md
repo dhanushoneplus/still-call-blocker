@@ -1,4 +1,17 @@
-# Get-On Labs apps website
+# Still: Call Blocker Assistant
+
+Still: Call Blocker Assistant is a privacy-first, fully offline Android call blocker that filters incoming calls using contacts-only protection and number-prefix blocking rules. Multi-SIM and eSIM controls on Android 12 or later let you choose which active SIMs to protect. Still works alongside your existing dialer on supported Android 10+ devices, with on-device blocked-call history and a home-screen widget for quick controls. No ads, no accounts, no analytics, no Internet permission and no subscriptions — a one-time purchase.
+
+## Links & Official Profiles
+
+- Official App Page: https://folvi.dpdns.org/still/
+- Product Hunt: https://www.producthunt.com/products/still-call-blocker-assistant
+- AlternativeTo: https://alternativeto.net/software/still-call-blocker-assistant/
+- Google Play Store: https://play.google.com/store/apps/details?id=com.gol.stillcallblocker
+
+Android package ID: `com.gol.stillcallblocker`.
+
+## Get-On Labs apps website
 
 Static GitHub Pages site for the Get-On Labs app portfolio. The repository name is historical; this site serves multiple apps.
 
