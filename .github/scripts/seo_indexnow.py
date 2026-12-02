@@ -80,6 +80,13 @@ class Page(HTMLParser):
             self.in_json = False
 
 
+def is_mobile_application(node):
+    types = node.get("@type")
+    return types == "MobileApplication" or (
+        isinstance(types, list) and "MobileApplication" in types
+    )
+
+
 def validate(current):
     if get(KEY_URL).decode().strip() != KEY:
         raise ValueError("IndexNow key file mismatch")
@@ -100,7 +107,7 @@ def validate(current):
             raise ValueError(f"Canonical/indexability check failed: {url}")
         if url in (ROOT + "/still/", ROOT + "/buzzpa/"):
             graph = [node for item in page.jsonld for node in item.get("@graph", [item])]
-            apps = [node for node in graph if node.get("@type") == "MobileApplication"]
+            apps = [node for node in graph if is_mobile_application(node)]
             if len(apps) != 1 or apps[0].get("url") != url or not apps[0].get("installUrl", "").startswith("https://play.google.com/store/apps/details?id="):
                 raise ValueError(f"Application JSON-LD check failed: {url}")
         if url in (ROOT + "/", ROOT + "/still/", ROOT + "/buzzpa/"):
