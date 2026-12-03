@@ -19,3 +19,6 @@
 /* Buzzpa uses the same carousel shell and controls as Still, with its own palette.
    Preserve the full 9:16 screenshots instead of cropping them to Still's 9:20 ratio. */
 .buzzpa-visual .carousel-viewport{background:#e8e0f0}.buzzpa-visual .carousel-slide img{width:100%;aspect-ratio:9/16;object-fit:contain;object-position:center;background:#f9f6fc}.buzzpa-visual .carousel-arrow{border-color:#d4c6e5}.buzzpa-visual .carousel-dots button{background:#cbbbdc}.buzzpa-visual .carousel-dots button[aria-current=true]{background:var(--accent)}.buzzpa-visual.app-carousel:focus-within{box-shadow:0 24px 45px -32px #47306155,0 0 0 2px #73509c26}
+
+/* Make the site and app names the main visible titles while retaining the existing taglines. */
+.home-hero h1{margin-bottom:12px}.hero-tagline{font-size:clamp(22px,3.2vw,38px);font-weight:650;line-height:1.2;letter-spacing:-.035em;margin:0 0 20px}.hero-tagline span{color:var(--accent)}.app-hero .app-identity{align-items:center;margin:0 0 20px}.app-hero .app-identity h1.app-name{color:var(--accent);font-size:clamp(30px,4.2vw,54px);font-weight:750;letter-spacing:-.045em;line-height:1.12;max-width:none;margin:0;min-width:0;overflow-wrap:break-word}.app-hero .hero-tagline{font-size:clamp(22px,3vw,34px)}
