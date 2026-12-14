@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>MicRoute | Clubhouse Audio Routing for Android</title>
+  <meta name="description" content="Share music in compatible Clubhouse rooms on Android, with optional microphone mixing. See which sessions work and how to set up MicRoute for testing.">
+  <link rel="canonical" href="https://folvi.dpdns.org/microute/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Get-On Labs">
+  <meta property="og:title" content="MicRoute | Clubhouse Audio Routing for Android">
+  <meta property="og:description" content="Share music in compatible Clubhouse rooms on Android, with optional microphone mixing. See which sessions work and how to set up MicRoute for testing.">
+  <meta property="og:url" content="https://folvi.dpdns.org/microute/">
+  <link rel="icon" href="/assets/microute-icon.png" type="image/png">
+  <link rel="stylesheet" href="/assets/portfolio.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://folvi.dpdns.org/microute/#webpage","url":"https://folvi.dpdns.org/microute/","name":"MicRoute | Clubhouse Audio Routing for Android","description":"Share music in compatible Clubhouse rooms on Android, with optional microphone mixing. See which sessions work and how to set up MicRoute for testing.","isPartOf":{"@id":"https://folvi.dpdns.org/#website"},"mainEntity":{"@type":"MobileApplication","@id":"https://folvi.dpdns.org/microute/#app","name":"MicRoute","description":"Route media audio from an Android app into compatible voice chat, including supported Clubhouse sessions, with optional microphone mixing.","url":"https://folvi.dpdns.org/microute/","image":"https://folvi.dpdns.org/assets/microute-icon.png","operatingSystem":"Android 14 or later","applicationCategory":"MultimediaApplication","publisher":{"@id":"https://folvi.dpdns.org/#organization"}}}</script>
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-app="microute">
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="header">
+  <a class="brand" href="/" aria-label="Get-On Labs home"><img class="brand-mark" src="/assets/labs-logo.png" width="36" height="36" alt="Get-On Labs logo">Get-On Labs</a>
+  <nav aria-label="Main navigation">
+  <a href="/#apps">Apps</a>
+  <details class="products-nav">
+    <summary>Products</summary>
+    <ul>
+      <li><a href="/still/">Still</a></li>
+      <li><a href="/buzzpa/">Buzzpa</a></li>
+      <li><a href="/microute/">MicRoute</a></li>
+    </ul>
+  </details>
+  <a href="/#support">Support</a>
+</nav>
+</header>
+<main id="main">
+<section class="app-hero">
+  <div>
+    <a class="back-link" href="/#apps">← All apps</a>
+    <div class="app-identity">
+      <img src="/assets/microute-icon.png" width="60" height="60" alt="MicRoute app icon">
+      <h1 class="app-name">MicRoute</h1>
+    </div>
+    <p class="hero-tagline">Bring your media <span>into the conversation.</span></p>
+    <p class="lead">Share music from a selected Android media app in a compatible Clubhouse room or other supported voice chat. Add your microphone when you want to speak over the music.</p>
+    <div class="actions">
+      <a class="button" href="/microute/setup/">Open tester setup guide</a>
+      <a class="plain-action" href="#compatibility">Check compatibility ↓</a>
+    </div>
+    <p class="fine-print">Internal testing · Android 14+ required · Wireless debugging setup · Microphone off by default</p>
+  </div>
+  <figure class="app-visual microute-flow" aria-labelledby="route-caption">
+    <ol class="route-steps">
+      <li><strong>Media app</strong><span>Choose the audio source</span></li>
+      <li class="route-mix"><img src="/assets/microute-icon.png" width="38" height="38" alt="MicRoute app icon"><div><strong>MicRoute</strong><span>Adjust media and optional mic levels</span></div></li>
+      <li><strong>Compatible voice chat</strong><span>Participants hear the routed audio</span></li>
+    </ol>
+    <figcaption id="route-caption">How audio moves between apps</figcaption>
+  </figure>
+</section>
+
+<section class="feature-grid" aria-label="MicRoute features">
+  <article><h2>Choose the source</h2><p>Pick a media app or let MicRoute select an eligible player in Automatic mode.</p></article>
+  <article><h2>Mix media and mic</h2><p>Adjust each input separately. When you enable mic mixing, optional ducking lowers the media while you speak.</p></article>
+  <article><h2>Control the session</h2><p>Use the app, notification, or home-screen widget to manage routing and mic mixing during a session.</p></article>
+</section>
+
+<section class="guide" id="compatibility" aria-labelledby="compatibility-title">
+  <div>
+    <h2 id="compatibility-title">What works today</h2>
+    <p>Android 14 or later is required to install the test build. Routing has been physically tested on the OnePlus 9RT running Android 14 with OxygenOS. See the <a href="/microute/setup/#oxygenos">OxygenOS pairing caveat</a>.</p>
+  </div>
+  <ol class="steps">
+    <li><strong>Connect on your phone.</strong><p>Pair MicRoute through Android Wireless debugging on trusted Wi-Fi. The normal wireless setup runs on the phone without a computer or root access.</p></li>
+    <li><strong>Start with media only.</strong><p>Try a private voice session with someone who can confirm what they hear. Live switching between VLC and YouTube Music was tested on the OnePlus 9RT.</p></li>
+    <li><strong>Check your specific setup.</strong><p>Voice app compatibility depends on the recording mode and route used in that session. Other phones, Android releases, and external audio devices are still being evaluated.</p></li>
+  </ol>
+</section>
+
+<section class="faq-section" aria-labelledby="faq-title">
+  <div class="section-heading">
+    <h2 id="faq-title">Common questions</h2>
+    <a class="text-link" href="/microute/privacy-policy.html">Read the privacy policy ↗</a>
+  </div>
+  <details id="clubhouse"><summary>Can I play music in a Clubhouse room on Android?</summary><p>MicRoute routed media audio into a Clubhouse session on the OnePlus 9RT running Android 14. You can share your music player’s audio and optionally mix in your microphone. Routing depends on the input mode Clubhouse uses for that session. MicRoute is an independent app. <a href="/microute/setup/#clubhouse">See the Clubhouse audio setup</a>.</p></details>
+  <details><summary>Does MicRoute work with every voice app?</summary><p>Compatibility depends on how the receiving app records audio. The current build routes to compatible sessions using Android’s voice communication input. Some sessions use the standard microphone input instead.</p></details>
+  <details><summary>Will participants hear my physical microphone?</summary><p>Mic mixing starts off on a fresh install. If you turn it on during a session or enable the Mic at Start preference, your voice may be heard once MicRoute verifies a compatible receiver. Your voice app can return to its normal microphone when routing stops.</p></details>
+  <details><summary>Does MicRoute keep recordings?</summary><p>MicRoute processes audio on your phone and doesn’t save or upload recordings. The receiving voice app can transmit what you route to its participants under its own settings and policies.</p></details>
+</section>
+<section class="support" id="support" aria-labelledby="support-title">
+  <div>
+    <h2 id="support-title">Report a test result</h2>
+    <p>Include your phone model, Android version, MicRoute version, media app, voice app, audio device, and the last step that worked. Leave out pairing codes, private chat details, and audio recordings.</p>
+  </div>
+  <div class="support-contact">
+    <a class="email" href="mailto:getonlabs@gmail.com?subject=MicRoute%20test%20feedback">getonlabs@gmail.com</a>
+    <div class="actions">
+      <a class="button light" href="mailto:getonlabs@gmail.com?subject=MicRoute%20test%20feedback">Email feedback</a>
+      <button class="button ghost" type="button" data-copy-email>Copy email address</button>
+    </div>
+    <p class="email-status" role="status" aria-live="polite"></p>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div><a class="footer-brand" href="/">Get-On Labs</a></div>
+  <div>
+    <span class="footer-label">THE APPS</span>
+    <a href="/still/">Still: Call Blocker Assistant</a>
+    <a href="/buzzpa/">Buzzpa Alarms &amp; Reminders</a>
+    <a href="/microute/">MicRoute</a>
+  </div>
+  <div>
+    <span class="footer-label">MICROUTE SUPPORT</span>
+    <a href="/microute/setup/">Setup and troubleshooting</a>
+    <a href="/microute/privacy-policy.html">MicRoute privacy policy</a>
+    <a href="mailto:getonlabs@gmail.com?subject=MicRoute%20support">getonlabs@gmail.com</a>
+  </div>
+</footer>
+</div>
+</body>
+</html>

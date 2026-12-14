@@ -114,3 +114,22 @@ document.querySelectorAll('[data-carousel]').forEach(carousel => {
   update(0);
   schedule();
 });
+
+document.querySelectorAll('.products-nav').forEach(products => {
+  const summary = products.querySelector('summary');
+
+  document.addEventListener('click', event => {
+    if (products.open && !products.contains(event.target)) products.open = false;
+  });
+
+  products.addEventListener('focusout', event => {
+    if (!products.contains(event.relatedTarget)) products.open = false;
+  });
+
+  products.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || !products.open) return;
+    event.preventDefault();
+    products.open = false;
+    summary.focus();
+  });
+});

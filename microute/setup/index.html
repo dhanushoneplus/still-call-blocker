@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>MicRoute setup and tester guide | Get-On Labs</title>
+  <meta name="description" content="Pair MicRoute with Android Wireless debugging, try a media-only session, and troubleshoot audio routing or microphone mixing.">
+  <link rel="canonical" href="https://folvi.dpdns.org/microute/setup/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Get-On Labs">
+  <meta property="og:title" content="MicRoute setup and tester guide">
+  <meta property="og:description" content="Pair MicRoute with Android Wireless debugging, try a media-only session, and troubleshoot audio routing or microphone mixing.">
+  <meta property="og:url" content="https://folvi.dpdns.org/microute/setup/">
+  <link rel="icon" href="/assets/microute-icon.png" type="image/png">
+  <link rel="stylesheet" href="/assets/portfolio.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://folvi.dpdns.org/microute/setup/#webpage","url":"https://folvi.dpdns.org/microute/setup/","name":"MicRoute setup and tester guide","description":"Pair MicRoute with Android Wireless debugging, try a media-only session, and troubleshoot audio routing or microphone mixing.","isPartOf":{"@id":"https://folvi.dpdns.org/#website"}}</script>
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-app="microute">
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="header">
+  <a class="brand" href="/" aria-label="Get-On Labs home"><img class="brand-mark" src="/assets/labs-logo.png" width="36" height="36" alt="Get-On Labs logo">Get-On Labs</a>
+  <nav aria-label="Main navigation">
+  <a href="/#apps">Apps</a>
+  <details class="products-nav">
+    <summary>Products</summary>
+    <ul>
+      <li><a href="/still/">Still</a></li>
+      <li><a href="/buzzpa/">Buzzpa</a></li>
+      <li><a href="/microute/">MicRoute</a></li>
+    </ul>
+  </details>
+  <a href="/#support">Support</a>
+</nav>
+</header>
+<main id="main">
+<div class="policy-title">
+  <a class="back-link" href="/microute/">← MicRoute</a>
+  <h1>Setup and tester guide</h1>
+  <p>Use the MicRoute build supplied by Get-On Labs. This guide applies to the current Android 14+ internal test.</p>
+</div>
+<div class="policy-layout">
+  <nav class="toc" aria-label="In this guide">
+    <h2>In this guide</h2>
+    <a href="#pair">Pair and activate</a>
+    <a href="#media">Test media routing</a>
+    <a href="#clubhouse">Share music in Clubhouse</a>
+    <a href="#microphone">Try microphone mixing</a>
+    <a href="#stop">Stop and revoke access</a>
+    <a href="#troubleshoot">Troubleshooting</a>
+  </nav>
+  <div class="policy">
+    <section id="pair">
+      <h2>Pair and activate</h2>
+      <ol>
+        <li>Unlock your phone, connect to trusted Wi-Fi, and enable <strong>Wireless debugging</strong> under Android <strong>Developer options</strong>.</li>
+        <li>Open MicRoute and allow notifications. In <strong>Connection settings</strong>, tap <strong>Pair via notification</strong>.</li>
+        <li>In Wireless debugging, choose <strong>Pair device with pairing code</strong>. Keep that screen open. From the MicRoute notification, tap <strong>Enter code</strong> and enter the pairing port, a space, and the six-digit code.</li>
+        <li>Return to MicRoute. Let it detect the connection port, or enter the port from <strong>IP address &amp; Port</strong> on the main Wireless debugging screen. Tap <strong>Enable controls</strong>.</li>
+      </ol>
+      <p>The pairing port comes from the temporary code dialog. The connection port comes from the main Wireless debugging screen and can change. To pair manually, choose <strong>Enter details in split screen</strong>. MicRoute still needs notifications to enable the controls.</p>
+    </section>
+    <section id="media">
+      <h2>Test media routing first</h2>
+      <ol>
+        <li>Join a private session with a consenting listener. Leave <strong>Mic at Start</strong> off in MicRoute.</li>
+        <li>Play audio in one media app. Leave <strong>Source</strong> on Automatic or choose that media app explicitly.</li>
+        <li>Tap <strong>Start audio</strong>. Ask the listener what they hear and confirm that you can still hear them.</li>
+        <li>If you’re testing Automatic switching, pause the first player, start the second, and ask the listener to confirm the switch. A manually selected source stays pinned.</li>
+      </ol>
+    </section>
+    <section id="clubhouse">
+      <h2>Share music in a Clubhouse room</h2>
+      <p>In a private Clubhouse room, join as a speaker with a consenting listener. Play music in your selected Android media app, start routing in MicRoute with mic mixing off, and ask the listener to confirm the music. To talk over the music, turn on mic mixing in MicRoute after the media path works. If transmission stays silent, the room session may be using an Android input mode the current build doesn’t support.</p>
+    </section>
+    <section id="microphone">
+      <h2>Try microphone mixing</h2>
+      <p>With media routing working and the listener’s consent, select <strong>Mic on</strong> in MicRoute. If the mic is suspended, check that the same voice app is actively using a compatible input. <strong>Mic off</strong> cancels the request and automatic resumption.</p>
+      <p>Fresh test installs start with media gain at +3 dB and mic gain at +9 dB. Adjust each to a comfortable level and ask the listener to confirm. <strong>Reset</strong> returns the corresponding gain to 0 dB.</p>
+    </section>
+    <section id="stop">
+      <h2>Stop and revoke access</h2>
+      <p>Mute yourself in the voice app before selecting <strong>Stop audio</strong>. Your voice app may return to the physical mic when routing stops. Use <strong>Exit</strong> to close MicRoute’s controls. To verify normal mic restoration, unmute deliberately with your test listener still connected.</p>
+      <p>To revoke pairing, open Android <strong>Wireless debugging</strong>, select MicRoute under <strong>Paired devices</strong>, and choose <strong>Forget</strong>. You can also turn Wireless debugging off when you’re done.</p>
+    </section>
+    <section id="troubleshoot">
+      <h2>Troubleshooting</h2>
+      <ul>
+        <li><strong>Can’t enter the pairing code.</strong> Keep the current pairing dialog open while replying to the notification. If the dialog closes or the code expires, generate a fresh code. If notification entry still fails, try <strong>Enter details in split screen</strong>.</li>
+        <li><strong>Activation fails.</strong> Check that the phone is unlocked, notifications are enabled, and Wireless debugging is on. Check the current connection port before trying to pair again.</li>
+        <li><strong>No media source.</strong> Keep one player active, or choose it manually under Source. Test with media you have permission to share.</li>
+        <li><strong>Listener hears neither media nor mic.</strong> Try a new private session and confirm the voice app is actively receiving speech. Some recording modes and external routes are incompatible.</li>
+        <li><strong>Mic unavailable or suspended.</strong> Check Android’s microphone privacy switch and whether the same voice app is still using a compatible route. Turn Mic off if you want to cancel the request.</li>
+      </ul>
+      <details id="oxygenos" open>
+        <summary>OnePlus and OxygenOS pairing caveat</summary>
+        <p>On the tested OnePlus 9RT running OxygenOS 14, the initial pairing attempt failed. Pairing and activation succeeded after the tester turned on the Developer options switch labeled <strong>Disable permission monitoring</strong>. This is a single-device observation. It’s still unclear whether the setting affects code entry, pairing, helper activation, or more than one of those steps.</p>
+        <p>Start with your existing permission settings. If setup fails, send your OxygenOS version and say whether the failure occurred while entering the code, accepting the pair, or enabling controls. The <a href="https://shizuku.rikka.app/guide/setup/">Shizuku guide</a> documents a related OPPO and OnePlus limitation on ADB permissions. MicRoute uses its own pairing flow.</p>
+      </details>
+    </section>
+  </div>
+</div>
+<section class="support" id="support" aria-labelledby="support-title">
+  <div>
+    <h2 id="support-title">Report a test result</h2>
+    <p>Include your phone model, Android version, MicRoute version, media app, voice app, audio device, and the last step that worked. Leave out pairing codes, private chat details, and audio recordings.</p>
+  </div>
+  <div class="support-contact">
+    <a class="email" href="mailto:getonlabs@gmail.com?subject=MicRoute%20test%20feedback">getonlabs@gmail.com</a>
+    <div class="actions">
+      <a class="button light" href="mailto:getonlabs@gmail.com?subject=MicRoute%20test%20feedback">Email feedback</a>
+      <button class="button ghost" type="button" data-copy-email>Copy email address</button>
+    </div>
+    <p class="email-status" role="status" aria-live="polite"></p>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div><a class="footer-brand" href="/">Get-On Labs</a></div>
+  <div>
+    <span class="footer-label">THE APPS</span>
+    <a href="/still/">Still: Call Blocker Assistant</a>
+    <a href="/buzzpa/">Buzzpa Alarms &amp; Reminders</a>
+    <a href="/microute/">MicRoute</a>
+  </div>
+  <div>
+    <span class="footer-label">MICROUTE SUPPORT</span>
+    <a href="/microute/setup/">Setup and troubleshooting</a>
+    <a href="/microute/privacy-policy.html">MicRoute privacy policy</a>
+    <a href="mailto:getonlabs@gmail.com?subject=MicRoute%20support">getonlabs@gmail.com</a>
+  </div>
+</footer>
+</div>
+</body>
+</html>

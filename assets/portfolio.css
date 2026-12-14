@@ -25,3 +25,24 @@
 
 /* Get-On Labs identity: shared emblem and responsive homepage brand artwork. */
 .brand .brand-mark{display:block;width:36px;height:36px;flex:0 0 36px;border-radius:0;background:transparent;padding:0;object-fit:contain}.home-hero.brand-hero{max-width:none;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.75fr);align-items:center;gap:48px}.home-hero.brand-hero:before,.home-hero.brand-hero:after{display:none;content:none}.brand-hero-art{margin:0;justify-self:center;width:min(100%,420px)}.brand-hero-art img{width:100%;height:auto;object-fit:contain}.brand-hero-copy{min-width:0}@media(max-width:850px){.home-hero.brand-hero{grid-template-columns:1fr;gap:16px}.brand-hero-art{width:min(100%,290px);justify-self:start}}@media(max-width:480px){.brand .brand-mark{width:32px;height:32px;flex-basis:32px}.brand-hero-art{width:min(100%,235px)}}
+
+body[data-app="microute"],.app-card.microute{--accent:#216452;--tint:#e7f3ed}
+.products-nav{position:relative;border:0;padding:0}
+.products-nav summary{display:flex;align-items:center;gap:9px;min-height:44px;padding:0;color:var(--muted);font-size:14px;font-weight:inherit;list-style:none;white-space:nowrap}
+.products-nav summary::-webkit-details-marker{display:none}
+.products-nav summary::after{content:"";width:6px;height:6px;border-right:1.5px solid;border-bottom:1.5px solid;transform:translateY(-2px) rotate(45deg)}
+.products-nav[open] summary,.products-nav summary:hover{color:var(--accent)}
+.products-nav[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.products-nav ul{position:absolute;right:0;top:100%;z-index:4;min-width:158px;background:var(--paper);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 26px #203f341a;margin:0;padding:6px;list-style:none}
+.header nav .products-nav li a{display:flex;padding:0 12px;border-radius:7px}
+.header nav .products-nav li a:hover,.header nav .products-nav li a[aria-current="page"]{background:var(--tint)}
+.microute-flow{padding:clamp(20px,3vw,32px)}
+.route-steps{display:grid;gap:24px;padding:0;margin:0;list-style:none}
+.route-steps li{position:relative;border:1px solid var(--line);border-radius:16px;background:var(--paper);padding:13px 16px}
+.route-steps li:not(:last-child)::after{position:absolute;content:"";width:8px;height:8px;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);left:calc(50% - 4px);bottom:-16px;transform:rotate(45deg)}
+.route-steps strong,.route-steps span{display:block}
+.route-steps span{font-size:13px;line-height:1.45;color:var(--muted)}
+.route-steps .route-mix{display:flex;align-items:center;gap:12px;background:#d7ede3;border-color:#bfdcd0}
+.route-steps .route-mix img{width:38px;height:38px;flex-shrink:0;border-radius:9px;margin:0}
+@media(min-width:1000px){.app-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.app-card{display:flex;flex-direction:column;padding:clamp(22px,2.5vw,34px)}.app-card h3{font-size:clamp(24px,2.7vw,35px)}.app-card-links{margin-top:auto;gap:10px}}
+@media(max-width:650px){.products-nav summary{font-size:13px}body[data-app="microute"] .feature-grid article{padding-left:0}}

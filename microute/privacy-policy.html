@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>MicRoute privacy policy | Get-On Labs</title>
+  <meta name="description" content="How MicRoute handles media audio, optional microphone mixing, local wireless debugging, saved settings and support messages.">
+  <link rel="canonical" href="https://folvi.dpdns.org/microute/privacy-policy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Get-On Labs">
+  <meta property="og:title" content="MicRoute privacy policy">
+  <meta property="og:description" content="How MicRoute handles media audio, optional microphone mixing, local wireless debugging, saved settings and support messages.">
+  <meta property="og:url" content="https://folvi.dpdns.org/microute/privacy-policy.html">
+  <link rel="icon" href="/assets/microute-icon.png" type="image/png">
+  <link rel="stylesheet" href="/assets/portfolio.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://folvi.dpdns.org/microute/privacy-policy.html#webpage","url":"https://folvi.dpdns.org/microute/privacy-policy.html","name":"MicRoute privacy policy","description":"How MicRoute handles media audio, optional microphone mixing, local wireless debugging, saved settings and support messages.","isPartOf":{"@id":"https://folvi.dpdns.org/#website"}}</script>
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-app="microute">
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="header">
+  <a class="brand" href="/" aria-label="Get-On Labs home"><img class="brand-mark" src="/assets/labs-logo.png" width="36" height="36" alt="Get-On Labs logo">Get-On Labs</a>
+  <nav aria-label="Main navigation">
+  <a href="/#apps">Apps</a>
+  <details class="products-nav">
+    <summary>Products</summary>
+    <ul>
+      <li><a href="/still/">Still</a></li>
+      <li><a href="/buzzpa/">Buzzpa</a></li>
+      <li><a href="/microute/">MicRoute</a></li>
+    </ul>
+  </details>
+  <a href="/#support">Support</a>
+</nav>
+</header>
+<main id="main">
+<div class="policy-title">
+  <a class="back-link" href="/microute/">← MicRoute</a>
+  <h1>MicRoute privacy policy</h1>
+  <p>Applies to the Android test build. Publisher Get-On Labs. Contact <a href="mailto:getonlabs@gmail.com?subject=MicRoute%20privacy">getonlabs@gmail.com</a>.</p>
+</div>
+<div class="policy-layout">
+  <nav class="toc" aria-label="On this page">
+    <h2>On this page</h2>
+    <a href="#audio">Media and microphone</a>
+    <a href="#debugging">Wireless debugging</a>
+    <a href="#settings">Settings and diagnostics</a>
+    <a href="#remove">Remove access and data</a>
+    <a href="#contact">Support and website</a>
+  </nav>
+  <div class="policy">
+    <section id="audio">
+      <h2>Media and microphone audio</h2>
+      <p>When you start a routing session, MicRoute processes audio from a selected media app on your phone. Its Android shell helper routes that audio into compatible voice communication sessions. MicRoute does not store audio recordings or upload media or microphone audio to Get-On Labs.</p>
+      <p>Physical microphone mixing is off by default. You can turn it on during a session or explicitly set your Mic at Start preference. MicRoute checks that it has a compatible receiver and may suspend the microphone when that receiver or route is unavailable. Turn Mic off to cancel mixing and automatic resumption.</p>
+      <p>Android routes the outgoing audio by recording mode. More than one matching voice app can receive it if multiple apps are recording at the same time. A receiving voice app may transmit routed media and enabled mic audio to people in your session. Its own terms, privacy practices, and recording controls apply. Mute in the voice app before stopping MicRoute if you don’t want its normal microphone to resume sending your voice.</p>
+    </section>
+    <section id="debugging">
+      <h2>Wireless debugging and notifications</h2>
+      <p>MicRoute uses network access to discover Android Wireless debugging on the local network and connects to the debugging service on your own phone. You authorize this access when pairing in Android Settings. MicRoute keeps its pairing key in Android Keystore. You can forget the paired device in Android Settings.</p>
+      <p>Notifications support pairing, show routing state and provide controls to manage the session. MicRoute uses a foreground service to keep those controls available while the session is active.</p>
+    </section>
+    <section id="settings">
+      <h2>Settings and diagnostics</h2>
+      <p>MicRoute stores preferences on your phone, including the selected media app, gains, mic and ducking preferences, pairing status, and the last connection port. Android system logs may contain diagnostic information such as package names, audio routing state, and errors. These logs contain no recorded audio from MicRoute.</p>
+      <p>To show the source picker, MicRoute queries launchable and eligible media apps on your device. It also checks active playback, recording state, and audio routes locally to choose a media source and verify a receiver for microphone mixing. MicRoute does not send that information to Get-On Labs.</p>
+    </section>
+    <section id="remove">
+      <h2>Remove access and data</h2>
+      <p>Use <strong>Exit</strong> to close MicRoute’s controls. To revoke wireless debugging authorization, open Android <strong>Wireless debugging</strong>, select MicRoute under <strong>Paired devices</strong>, and choose <strong>Forget</strong>. To remove MicRoute’s app settings and locally stored pairing key, clear its app storage or uninstall it.</p>
+    </section>
+    <section id="contact">
+      <h2>Support and website</h2>
+      <p>If you email support, your email provider sends the information you choose to share. Avoid sending pairing codes, voice recordings, and private conversation details. Use the contact above for privacy questions or requests about information you have emailed.</p>
+      <p>This website is hosted by GitHub Pages. GitHub may process ordinary website request information under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>.</p>
+    </section>
+  </div>
+</div>
+</main>
+<footer class="footer">
+  <div><a class="footer-brand" href="/">Get-On Labs</a></div>
+  <div>
+    <span class="footer-label">THE APPS</span>
+    <a href="/still/">Still: Call Blocker Assistant</a>
+    <a href="/buzzpa/">Buzzpa Alarms &amp; Reminders</a>
+    <a href="/microute/">MicRoute</a>
+  </div>
+  <div>
+    <span class="footer-label">MICROUTE SUPPORT</span>
+    <a href="/microute/setup/">Setup and troubleshooting</a>
+    <a href="/microute/privacy-policy.html">MicRoute privacy policy</a>
+    <a href="mailto:getonlabs@gmail.com?subject=MicRoute%20support">getonlabs@gmail.com</a>
+  </div>
+</footer>
+</div>
+</body>
+</html>
